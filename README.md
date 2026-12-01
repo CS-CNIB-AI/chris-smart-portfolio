@@ -1,6 +1,7 @@
 # Chris Smart — personal portfolio
 
-A single-page HTML and CSS learning project presenting my accessibility work, training, developing web skills and interests. No JavaScript or frameworks are used.
+A single-page HTML and CSS learning project presenting my accessibility work, training, developing web skills and interests. No JavaScript or frameworks are used. 
+[Visit Chris Smart's Portfolio](https://cs-cnib-ai.github.io/chris-smart-portfolio/)
 
 ## How to open
 Extract the ZIP and open index.html in a browser. Keep the stylesheet, résumé and images in their original relative locations.
